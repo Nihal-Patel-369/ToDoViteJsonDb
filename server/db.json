@@ -1,0 +1,41 @@
+{
+  "todos": [
+    {
+      "title": "task 1",
+      "completed": false,
+      "suggestion": "Start your day by tackling your most important task first; that feeling of accomplishment will fuel your productivity all day long!",
+      "id": "zKyE8v_VDMY"
+    },
+    {
+      "title": "gym at 6 pm",
+      "completed": false,
+      "suggestion": "Set out your gym clothes now, and look forward to that fantastic feeling of accomplishment after your 6 pm workout!",
+      "id": "6-oxNmK-nIw"
+    },
+    {
+      "title": "React interview",
+      "completed": false,
+      "suggestion": "No AI suggestion available.",
+      "id": "NvC5_yGMnO8"
+    },
+    {
+      "title": "JS prectices",
+      "completed": false,
+      "suggestion": "Start with a small, fun JS challenge or project each day; consistent effort builds incredible skills over time!",
+      "id": "_0v09ic4JdM"
+    },
+    {
+      "title": "react prectices",
+      "completed": false,
+      "suggestion": "Start with a small React component today; consistent effort builds incredible skills!",
+      "id": "yDCq73TAWfY"
+    },
+    {
+      "title": "class at 6 pm",
+      "completed": false,
+      "suggestion": "Set yourself up for a great class by taking a quick moment to mentally prepare or glance over any relevant notes beforehand!",
+      "id": "kZ3mJvDshqE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
